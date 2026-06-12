@@ -10,7 +10,7 @@
 * Date Release SNOW ID Developer Change Summary
 ******************************************************************************
 * 10-Jan-26 RLS-68001 Internal A. Bergstrom Git workflow adopted - prior history above
-* 15-Mar-26 RLS-[TBC] DMND0215099 [Developer] Add secondary table fallback for lookup
+* 15-Mar-26 RLS-[74892] DMND0215099 [Developer] Add secondary table fallback for lookup
 ******************************************************************************
 drop program 855_gcm099 go
 create program 855_gcm099
