@@ -1,0 +1,6 @@
+# Merge tool temporary files
+*.orig
+*_BACKUP_*
+*_BASE_*
+*_LOCAL_*
+*_REMOTE_*
